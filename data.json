@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-08T17:45-05:00",
+  "generated": "2026-12-09T07:30-05:00",
   "book_asof": "2026-10-12T10:41:00-04:00",
   "book_source": "TMSG screenshots IMG_6855\u20136861 from Giannis Bitounis, reply of 2026-10-12 10:45 ET",
   "network": "GTC-2026 North America Group B",
-  "value": 791813.6941604965,
+  "value": 791814.3010704356,
   "start_value": 1000000.0,
   "cash": 0.0,
-  "book_ret": -0.20818630583950348,
+  "book_ret": -0.2081856989295644,
   "bench_ret": -0.06156000347870927,
-  "relative": -0.14662630236079421,
-  "day_pnl": -4027.177606797082,
+  "relative": -0.14662569545085513,
+  "day_pnl": 1199.6686434215903,
   "rows": [
     {
       "ticker": "HUM",
@@ -25,7 +25,7 @@
       "value": 175742.60360054346,
       "pnl": -4257.396399456542,
       "pnl_pct": -0.023652202219202945,
-      "day_pct": -0.015225961752809547,
+      "day_pct": -0.01048156848730053,
       "thesis": "2027 stars recovery and CenterWell growth, confirmed by a guidance raise and benign cost trend. Post-earnings drift into Nov 13 with analysts still raising targets.",
       "exit": "A close below $410, a CMS recalculation of 2027 stars, or a guidance walk-back.",
       "stop": 409.69,
@@ -37,7 +37,7 @@
         "pct": -0.1462,
         "basis": "kept: TMSG auto close; tool's thesis stop $410 (-5.1%) is the close rule"
       },
-      "weight": 0.22194943696556144
+      "weight": 0.22194926684572516
     },
     {
       "ticker": "GS",
@@ -53,7 +53,7 @@
       "value": 162310.02850282408,
       "pnl": -17689.971497175924,
       "pnl_pct": -0.09827761942875524,
-      "day_pct": 0.005274289861284309,
+      "day_pct": 0.002773607548196555,
       "thesis": "",
       "exit": "",
       "stop": 849.39,
@@ -61,7 +61,7 @@
       "stop_set_by": "team (TMSG auto close, Giannis, Oct 12)",
       "stop_distance": 0.053539338125522695,
       "suggested_stop": null,
-      "weight": 0.20498512427839458
+      "weight": 0.2049849671613671
     },
     {
       "ticker": "COHR",
@@ -77,7 +77,7 @@
       "value": 140263.69168356998,
       "pnl": -39736.30831643002,
       "pnl_pct": -0.2207572684246113,
-      "day_pct": -0.024338624338624326,
+      "day_pct": 0.01414523615724761,
       "thesis": "Sold Nov 6 on its close exit; watch for a re-entry only if the data-center moratorium push fades.",
       "exit": "n/a (candidate)",
       "stop": 281.01,
@@ -85,7 +85,7 @@
       "stop_set_by": "team (TMSG auto close, Giannis, Oct 12)",
       "stop_distance": 0.2191323210412146,
       "suggested_stop": null,
-      "weight": 0.1771422908166315
+      "weight": 0.17714215504058303
     },
     {
       "ticker": "GEV",
@@ -101,7 +101,7 @@
       "value": 133563.76514065274,
       "pnl": -46436.234859347256,
       "pnl_pct": -0.25797908255192914,
-      "day_pct": 0.01586536784748449,
+      "day_pct": 0.004809700673861439,
       "thesis": "",
       "exit": "",
       "stop": 946.84,
@@ -109,7 +109,7 @@
       "stop_set_by": "team (TMSG auto close, Giannis, Oct 12)",
       "stop_distance": 0.28028735802651306,
       "suggested_stop": null,
-      "weight": 0.16868079716941606
+      "weight": 0.16868066787893443
     },
     {
       "ticker": "PENG",
@@ -125,7 +125,7 @@
       "value": 92454.9623058435,
       "pnl": -87545.0376941565,
       "pnl_pct": -0.48636132052309167,
-      "day_pct": -0.015293582413781093,
+      "day_pct": -0.002000045776367143,
       "thesis": "",
       "exit": "",
       "stop": 73.83,
@@ -133,7 +133,7 @@
       "stop_set_by": "team (TMSG auto close, Giannis, Oct 12)",
       "stop_distance": 0.8495491830317057,
       "suggested_stop": null,
-      "weight": 0.11676353034518668
+      "weight": 0.1167634408482592
     },
     {
       "ticker": "DVN",
@@ -149,7 +149,7 @@
       "value": 71092.90352246685,
       "pnl": -8907.096477533152,
       "pnl_pct": -0.11133870596916451,
-      "day_pct": -0.0024604808766934827,
+      "day_pct": 0.0009229595781086175,
       "thesis": "",
       "exit": "",
       "stop": 46.37,
@@ -157,7 +157,7 @@
       "stop_set_by": "team (TMSG auto close, Giannis, Oct 12)",
       "stop_distance": 0.06902371733885371,
       "suggested_stop": null,
-      "weight": 0.08978488759005561
+      "weight": 0.08978481877172209
     },
     {
       "ticker": "SPCX",
@@ -169,19 +169,19 @@
       "notional": 20000,
       "entry": 164.93,
       "shares": 121.26356636148668,
-      "last": 135.125,
-      "value": 16385.739404595886,
-      "pnl": -3614.2605954041137,
-      "pnl_pct": -0.18071302977020554,
-      "day_pct": 0.055581595187875976,
+      "last": 135.1300048828125,
+      "value": 16386.346314534952,
+      "pnl": -3613.6536854650476,
+      "pnl_pct": -0.1806826842732523,
+      "day_pct": 0.008388473065831459,
       "thesis": "",
       "exit": "",
       "stop": 156.68,
       "stop_pct": -0.05,
       "stop_set_by": "team (TMSG auto close, Giannis, Oct 12)",
-      "stop_distance": 0.15954486586493988,
+      "stop_distance": 0.1595019191768634,
       "suggested_stop": null,
-      "weight": 0.02069393283475416
+      "weight": 0.020694683453408996
     }
   ],
   "series": [
@@ -387,7 +387,7 @@
     },
     {
       "date": "2026-12-08",
-      "book": 791813.69,
+      "book": 791814.3,
       "bench": 938440.0
     }
   ],
