@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T07:30-05:00",
+  "generated": "2026-12-18T09:00-05:00",
   "book_asof": "2026-10-12T10:41:00-04:00",
   "book_source": "TMSG screenshots IMG_6855\u20136861 from Giannis Bitounis, reply of 2026-10-12 10:45 ET",
   "network": "GTC-2026 North America Group B",
@@ -9,7 +9,7 @@
   "book_ret": -0.15252717847347497,
   "bench_ret": -0.08117706189548302,
   "relative": -0.07135011657799195,
-  "day_pnl": 10784.284311394038,
+  "day_pnl": 9943.231356359729,
   "rows": [
     {
       "ticker": "HUM",
@@ -149,7 +149,7 @@
       "value": 65356.961701305314,
       "pnl": -14643.038298694686,
       "pnl_pct": -0.18303797873368355,
-      "day_pct": 0.010899900332451917,
+      "day_pct": -0.002081888634663076,
       "thesis": "",
       "exit": "",
       "stop": 46.37,
