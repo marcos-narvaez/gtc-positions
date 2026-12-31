@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T07:30-05:00",
+  "generated": "2026-12-31T09:00-05:00",
   "book_asof": "2026-10-12T10:41:00-04:00",
   "book_source": "TMSG screenshots IMG_6855\u20136861 from Giannis Bitounis, reply of 2026-10-12 10:45 ET",
   "network": "GTC-2026 North America Group B",
@@ -9,7 +9,7 @@
   "book_ret": -0.1826780779815642,
   "bench_ret": -0.06660436006344383,
   "relative": -0.11607371791812038,
-  "day_pnl": 2337.880439232241,
+  "day_pnl": 1630.569134884399,
   "rows": [
     {
       "ticker": "HUM",
@@ -25,7 +25,7 @@
       "value": 184582.96110733695,
       "pnl": 4582.961107336945,
       "pnl_pct": 0.025460895040760878,
-      "day_pct": 0.0035733386821723556,
+      "day_pct": -0.0002712535631782531,
       "thesis": "2027 stars recovery and CenterWell growth, confirmed by a guidance raise and benign cost trend. Post-earnings drift into Nov 13 with analysts still raising targets.",
       "exit": "A close below $410, a CMS recalculation of 2027 stars, or a guidance walk-back.",
       "stop": 409.69,
